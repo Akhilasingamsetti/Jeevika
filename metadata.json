@@ -1,0 +1,10 @@
+{
+  "name": "Jeevika",
+  "description": "An AI-powered premium FinTech platform providing job matching, skill certifications, financial tools, wallets, government scheme matches, and micro-business portals for India's unorganized workforce.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
